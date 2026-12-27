@@ -22,15 +22,15 @@ type actionCode string
 
 const (
 	power                  actionCode = "PR"
-	mute                              = "MU"
-	doNotDisturb                      = "DT"
-	volume                            = "VO"
-	treble                            = "TR"
-	bass                              = "BS"
-	balance                           = "BL"
-	sourceChannel                     = "CH"
-	keypadConnectingStatus            = "LS"
-	pa                                = "PA"
+	mute                   actionCode = "MU"
+	doNotDisturb           actionCode = "DT"
+	volume                 actionCode = "VO"
+	treble                 actionCode = "TR"
+	bass                   actionCode = "BS"
+	balance                actionCode = "BL"
+	sourceChannel          actionCode = "CH"
+	keypadConnectingStatus actionCode = "LS"
+	pa                     actionCode = "PA"
 )
 
 // ErrTimeout is returned if the amplifier doesn't respond in time. The serial port must be opened
