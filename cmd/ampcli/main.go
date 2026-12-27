@@ -80,8 +80,7 @@ func main() {
 		fmt.Printf("State of zone %s: %+v\n", z.ID(), state)
 	}
 
-	z.Refresh()
-
+	err = z.Refresh()
 	state = z.State()
 	if err != nil {
 		fmt.Printf("Unable to get state of zone %s: %s\n", z.ID(), err.Error())
