@@ -59,6 +59,7 @@ func main() {
 	z := amp.Zone(*zone)
 	if z == nil {
 		fmt.Printf("Supplied an unsupported zone ID: %d\n", *zone)
+		return
 	}
 
 	err = z.SetPower(*on)
